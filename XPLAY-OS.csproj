@@ -43,16 +43,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-   <Compile Include="XPLAY.Runtime\PE\PeHeaderReader.cs" />
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
     </Compile>
-    <Compile Include="MainPage.xaml.cs">
-    <Compile Include="XPLAY.Runtime\PE\PeHeaderReader.cs" /> 
+    <Compile Include="MainPage.xaml.cs"> 
       <DependentUpon>MainPage.xaml</DependentUpon>
     </Compile>
   </ItemGroup>
-
+<Compile Include="XPLAY.Runtime\PE\PeHeaderReader.cs" />
   <ItemGroup>
     <ApplicationDefinition Include="App.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -64,9 +62,8 @@
 
   <ItemGroup>
     <Content Include="Package.appxmanifest" />
-  <Content Include="Database\profiles.json" />
   </ItemGroup>
-
+<Content Include="Database\profiles.json" />
   <ItemGroup>
     <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform" Version="6.2.14" />
   </ItemGroup>
