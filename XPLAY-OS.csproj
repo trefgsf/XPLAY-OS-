@@ -43,10 +43,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+   <Compile Include="XPLAY.Runtime\PE\PeHeaderReader.cs" />
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
     </Compile>
     <Compile Include="MainPage.xaml.cs">
+    <Compile Include="XPLAY.Runtime\PE\PeHeaderReader.cs" /> 
       <DependentUpon>MainPage.xaml</DependentUpon>
     </Compile>
   </ItemGroup>
@@ -62,6 +64,7 @@
 
   <ItemGroup>
     <Content Include="Package.appxmanifest" />
+  <Content Include="Database\profiles.json" />
   </ItemGroup>
 
   <ItemGroup>
